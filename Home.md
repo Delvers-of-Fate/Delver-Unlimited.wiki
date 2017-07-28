@@ -17,3 +17,4 @@ Welcome to the Delver-Unlimited wiki!
 - Skip intro videos, or skip the entire main menu
 - Confirm deleting save files
 - New shiny exit button in main menu
+- Revamped debug overlay
