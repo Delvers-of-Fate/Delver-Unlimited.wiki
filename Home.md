@@ -4,6 +4,7 @@ Welcome to the Delver-Unlimited wiki!
 - [Official Thread on Steam](http://steamcommunity.com/app/249630/discussions/1/135513549095537831/)
 - [Preview Gallery](http://imgur.com/a/HsBWt)
 - [Releases Page](https://github.com/Council-Of-The-Delverers/Delver-Unlimited/releases)
+- [YouTube tutorial & showcase](https://youtu.be/Q8BZuU8ka9g)
 
 # Key features
 - Set FPS limit
