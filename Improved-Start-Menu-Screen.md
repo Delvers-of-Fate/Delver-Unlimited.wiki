@@ -1,4 +1,6 @@
-Because it was needed, like everything else!
+Because it was needed, like everything else! One of the first things we started modifying.
+
+<img align="right" width="500" height="173" alt="Main Menu Screen" title="Main Menu Screen" src="https://council-of-the-delverers.github.io/Delver-Unlimited/images/wiki/isms/main_menu_screen.png">
 
 # What's new?
 - Moved delete file save button
