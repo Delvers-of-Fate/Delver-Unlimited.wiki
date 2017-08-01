@@ -1,4 +1,5 @@
 # [Home](Home)
+- [Command Line Arguments](Command-Line-Arguments)
 - [Debug Overlay Overhaul](Debug-Overlay-Overhaul)
 - [Improved Start Menu Screen](Improved-Start-Menu-Screen)
 
