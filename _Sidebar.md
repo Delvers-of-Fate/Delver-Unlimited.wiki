@@ -1,6 +1,7 @@
 # [Home](Home)
 - [Command Line Arguments](Command-Line-Arguments)
 - [Debug Overlay Overhaul](Debug-Overlay-Overhaul)
+- [Improved DelvEdit](Improved-DelvEdit)
 - [Improved Start Menu Screen](Improved-Start-Menu-Screen)
 
 ## General information
