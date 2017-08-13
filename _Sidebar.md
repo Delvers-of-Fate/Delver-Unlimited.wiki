@@ -1,7 +1,7 @@
 # [Home](Home)
 - [Command Line Arguments](Command-Line-Arguments)
 - [Debug Overlay Overhaul](Debug-Overlay-Overhaul)
-- [Mod Selector](Mod-Selector)
+- [Mod Manager](Mod-Manager)
 - [Improved DelvEdit](Improved-DelvEdit)
 - [Improved Start Menu Screen](Improved-Start-Menu-Screen)
 
