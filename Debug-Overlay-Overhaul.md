@@ -6,5 +6,5 @@ So... the default one that comes with the game gave me a headace, so here is an 
 * Pressing `K` now closes the overlay
 * Replaced `DONE` in the overlay with `BACK`
 * Added spacing to make it easier for our eyes to seperate the things, and sorted
-* Added a healing ability, which restores HP and clears and effects
+* Added a healing ability, which restores HP and clears any effects
 * Currency tab, for spawning money!
