@@ -3,11 +3,10 @@ There must be a `mod.dat` file inside your mod folder!
 ```
 {
   "class": "net.cotd.delverunlimited.helper.Mod",
-  "modName": "SMORC mod",
-  "modType": "Legacy",
-  "modState": "Enabled"
+  "name": "Example mod",
+  "author": "Hawaii_Beach",
+  "description": "A desc can be really long, you know. But this one isn't, right?!",
+  "version": "1.0.0",
+  "url": "https://github.com/ElPumpo"
 }
 ```
-- Do NOT alter `class`
-- You don't have to specify `modState`
-- modType is either `Legacy` or `Workshop`
