@@ -7,6 +7,8 @@ Welcome to the Delver-Unlimited wiki!
 - [YouTube tutorial & showcase](https://youtu.be/Q8BZuU8ka9g)
 
 # Key features
+- Mod manager
+- Improved file dialogs powered by JavaFX (for DelvEdit)
 - Set FPS limit
 - Extended command line argument support
 - Game icon
