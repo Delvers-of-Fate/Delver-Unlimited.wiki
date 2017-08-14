@@ -1,3 +1,5 @@
+The mod manager is found within Main Menu > Options > Mods
+
 There must be a `mod.json` file inside your mod folder, or else it wont load!
 
 ```
