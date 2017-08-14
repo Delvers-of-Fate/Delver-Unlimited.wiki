@@ -1,13 +1,13 @@
-There must be a `mod.json` file inside your mod folder!
+There must be a `mod.json` file inside your mod folder, or else it wont load!
 
 ```
 {
   "class": "net.cotd.delverunlimited.helper.Mod",
-  "name": "Example mod",
+  "name": "Example Mod",
   "author": "Hawaii_Beach",
-  "description": "A desc can be really long, you know. But this one isn't, right?!",
+  "description": "Wait, is this a joke?",
   "version": "1.0.0",
-  "url": "https://github.com/ElPumpo"
+  "url": "https://example.org"
 }
 ```
 | Metadata | Explanation | 
