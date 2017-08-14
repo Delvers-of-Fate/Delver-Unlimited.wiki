@@ -1,4 +1,4 @@
-There must be a `mod.dat` file inside your mod folder!
+There must be a `mod.json` file inside your mod folder!
 
 ```
 {
