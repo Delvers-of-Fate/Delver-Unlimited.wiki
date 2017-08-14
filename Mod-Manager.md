@@ -17,4 +17,4 @@ There must be a `mod.dat` file inside your mod folder!
 | `author` | author(s) of the mod |
 | `description` | quick desc of mod |
 | `version` | the version of mod |
-| `url` | link to official post (optional) |
+| `url` | (optional) link to the mod |
