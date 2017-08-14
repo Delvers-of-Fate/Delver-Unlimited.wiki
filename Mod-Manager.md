@@ -10,3 +10,11 @@ There must be a `mod.dat` file inside your mod folder!
   "url": "https://github.com/ElPumpo"
 }
 ```
+| Metadata | Explanation | 
+| -------- |:-----------:|
+| `class` | don't alter, required by the serializer |
+| `name` | name of the mod |
+| `author` | author(s) of the mod |
+| `description` | quick desc of mod |
+| `version` | the version of mod |
+| `url` | link to official post (optional) |
