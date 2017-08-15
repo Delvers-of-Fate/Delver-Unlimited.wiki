@@ -1,6 +1,4 @@
-The mod manager is found within Main Menu > Options > Mods
-
-There must be a `mod.json` file inside your mod folder, or else it wont load!
+## `mod.json`
 
 ```
 {
@@ -20,3 +18,8 @@ There must be a `mod.json` file inside your mod folder, or else it wont load!
 | `description` | quick desc of mod |
 | `version` | the version of mod |
 | `url` | (optional) link to the mod |
+
+## Client
+The mod manager is found within **Main Menu** > **Options** > **Mods**
+
+<img title="Mod Manager Screen" alt="Mod Manager Screen" src="https://council-of-the-delverers.github.io/Delver-Unlimited/images/wiki/mm/mods_screen.png">
