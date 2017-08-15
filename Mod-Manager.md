@@ -27,3 +27,6 @@ Be aware that when the mod manager parses the file it will modify its content, a
 The mod manager is found within **Main Menu** > **Options** > **Mods**
 
 <img title="Mod Manager Screen" alt="Mod Manager Screen" src="https://council-of-the-delverers.github.io/Delver-Unlimited/images/wiki/mm/mods_screen.png">
+
+## Offically supported mods
+- [DMC](https://github.com/Council-of-the-Delverers/Dungeons-and-Delving)
