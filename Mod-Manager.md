@@ -12,7 +12,7 @@
 ```
 | Metadata | Explanation | 
 | -------- |:-----------:|
-| `class` | optional for the serializer |
+| `class` | (optional) for the serializer |
 | `name` | name of the mod |
 | `author` | author(s) of the mod |
 | `description` | quick desc of mod |
