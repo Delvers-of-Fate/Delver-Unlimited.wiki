@@ -1,8 +1,8 @@
-## `mod.json`
+## `mod_info.json`
 
 ```
 {
-  "class": "net.cotd.delverunlimited.helper.Mod",
+  "class": "net.cotd.delverunlimited.helper.ModInfo",
   "name": "Example Mod",
   "author": "Hawaii_Beach",
   "description": "Wait, is this a joke?",
@@ -21,7 +21,14 @@
 | `modState` | (do **NOT** specify) state of the mod (`Enabled` or `Disabled`) |
 | `modPath` | (do **NOT** specify) path to mod |
 
-Be aware that when the mod manager parses the file it will modify its content, and this modified content is NOT what you want to use for distribution!
+## `mod_settings.json`
+Do not distribute this file! It only contains basic information
+
+| Metadata | Explanation | 
+| -------- |:-----------:|
+| `class` | don't alter, required by the serializer |
+| `modState` | (do **NOT** specify) state of the mod (`Enabled` or `Disabled`) |
+| `modPath` | (do **NOT** specify) path to mod |
 
 ## Client
 The mod manager is found within **Main Menu** > **Options** > **Mods**
