@@ -18,6 +18,8 @@
 | `description` | quick desc of mod |
 | `version` | the version of mod |
 | `url` | (optional) link to the mod |
+| `modState` | (do **NOT ** use) state of the mod (`Enabled` or `Disabled`) |
+| `modPath` | (do **NOT ** use) path to mod |
 
 Be aware that when the mod manager parses the file it will modify its content, and this modified content is NOT what you want to use for distribution!
 
