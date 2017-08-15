@@ -30,8 +30,7 @@ Do not distribute this file! It only contains basic information
 | `modPath` | (do **NOT** specify) path to mod |
 
 ## Client
-The mod manager is found within **Main Menu** > **Options** > **Mods**
-Restart the game for the changes to take effect
+The mod manager is found within **Main Menu** > **Options** > **Mods**, restart the game for the changes to take effect
 
 <img title="Mod Manager Screen" alt="Mod Manager Screen" src="https://council-of-the-delverers.github.io/Delver-Unlimited/images/wiki/mm/mods_screen.png">
 
