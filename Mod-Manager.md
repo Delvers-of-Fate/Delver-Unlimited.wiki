@@ -18,8 +18,6 @@
 | `description` | quick desc of mod |
 | `version` | the version of mod |
 | `url` | (optional) link to the mod |
-| `modState` | (do **NOT** specify) state of the mod (`Enabled` or `Disabled`) |
-| `modPath` | (do **NOT** specify) path to mod |
 
 ## `mod_settings.json`
 Do not distribute this file! It only contains basic information
