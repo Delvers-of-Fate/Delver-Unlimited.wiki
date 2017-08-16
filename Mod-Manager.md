@@ -41,3 +41,8 @@ The mod manager is found within **Main Menu** > **Options** > **Mods**, restart 
 - [Flipped Creatures](https://steamcommunity.com/sharedfiles/filedetails/?id=899500500)
 - [Deutsche Übersetzung / German translation](https://steamcommunity.com/sharedfiles/filedetails/?id=892615445)
 - [Spears](https://steamcommunity.com/sharedfiles/filedetails/?id=892134984)
+### [Marxally]
+- [Delver en Català - Beta](http://steamcommunity.com/sharedfiles/filedetails/?id=897973672)
+- [Content Pack - Silly Weapons](http://steamcommunity.com/sharedfiles/filedetails/?id=971773662)
+- [Dark Souls - Iron and Sun set](http://steamcommunity.com/sharedfiles/filedetails/?id=901653814)
+- [BERSERK Sword - Guts' Dragonslayer](http://steamcommunity.com/sharedfiles/filedetails/?id=898907919)
