@@ -35,14 +35,22 @@ The mod manager is found within **Main Menu** > **Options** > **Mods**, restart 
 ## Offically supported mods
 ### the CotD team
 - [DMC](https://github.com/Council-of-the-Delverers/Dungeons-and-Delving)
+
 ### [BlueStone](https://steamcommunity.com/profiles/76561198253726684)
 - [MECH_PARTS](https://steamcommunity.com/sharedfiles/filedetails/?id=1111214928)
 - [The Library - Custom Level](https://steamcommunity.com/sharedfiles/filedetails/?id=906975198)
 - [Flipped Creatures](https://steamcommunity.com/sharedfiles/filedetails/?id=899500500)
 - [Deutsche Übersetzung / German translation](https://steamcommunity.com/sharedfiles/filedetails/?id=892615445)
 - [Spears](https://steamcommunity.com/sharedfiles/filedetails/?id=892134984)
+
 ### [Marxally](https://steamcommunity.com/id/marxally/)
 - [Delver en Català - Beta](https://steamcommunity.com/sharedfiles/filedetails/?id=897973672)
 - [Content Pack - Silly Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=971773662)
 - [Dark Souls - Iron and Sun set](https://steamcommunity.com/sharedfiles/filedetails/?id=901653814)
 - [BERSERK Sword - Guts' Dragonslayer](https://steamcommunity.com/sharedfiles/filedetails/?id=898907919)
+
+### [BurdBurd](http://steamcommunity.com/id/Berrigio)
+- [BurdBurd's Critter Cache](https://steamcommunity.com/sharedfiles/filedetails/?id=1112579702)
+- [BurdBurd's Geo Recolour](https://steamcommunity.com/sharedfiles/filedetails/?id=1108726646)
+- [BurdBurd's Neo Recolour](https://steamcommunity.com/sharedfiles/filedetails/?id=1108199041)
+- [BurdBurd's Expanded Dungeons](https://steamcommunity.com/sharedfiles/filedetails/?id=1107603681)
