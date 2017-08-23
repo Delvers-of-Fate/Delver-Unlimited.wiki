@@ -22,10 +22,12 @@
 ## `mod_settings.json`
 <img title="DO NOT DISTRIBUTE THIS FILE!" alt="DO NOT DISTRIBUTE THIS FILE!" src="https://council-of-the-delverers.github.io/Delver-Unlimited/images/wiki/mm/note.svg"/>
 
+File contains local user settings, and should not be shared.
+
 | Metadata | Explanation | 
 | -------- |:-----------:|
-| `modState` | (do **NOT** specify) state of the mod (`Enabled` or `Disabled`) |
-| `modPath` | (do **NOT** specify) path to mod |
+| `modState` | state of the mod - `Enabled` or `Disabled` |
+| `modPath` | path to mod |
 
 ## Client
 The mod manager is found within **Main Menu** > **Options** > **Mods**, restart the game for the changes to take effect
