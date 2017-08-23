@@ -35,6 +35,7 @@ The mod manager is found within **Main Menu** > **Options** > **Mods**, restart 
 <img title="Mod Manager Screen" alt="Mod Manager Screen" src="https://council-of-the-delverers.github.io/Delver-Unlimited/images/wiki/mm/mods_screen.png">
 
 ## Offically supported mods
+Your mod is supported but not on this list? Contact us ASAP!
 ### the CotD team
 - [DMC](https://github.com/Council-of-the-Delverers/Dungeons-and-Delving)
 
