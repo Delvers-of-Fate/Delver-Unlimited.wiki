@@ -20,7 +20,7 @@
 | `url` | (optional) link to the mod |
 
 ## `mod_settings.json`
-Do not distribute this file! It only contains basic information
+<a><img src="https://council-of-the-delverers.github.io/Delver-Unlimited/images/wiki/mm/note.svg"/></a>
 
 | Metadata | Explanation | 
 | -------- |:-----------:|
