@@ -56,3 +56,6 @@ The mod manager is found within **Main Menu** > **Options** > **Mods**, restart 
 - [BurdBurd's Geo Recolour](https://steamcommunity.com/sharedfiles/filedetails/?id=1108726646)
 - [BurdBurd's Neo Recolour](https://steamcommunity.com/sharedfiles/filedetails/?id=1108199041)
 - [BurdBurd's Expanded Dungeons](https://steamcommunity.com/sharedfiles/filedetails/?id=1107603681)
+
+### [Caio](http://steamcommunity.com/id/Caioba2003)
+- [Delver em Português - Beta](http://steamcommunity.com/sharedfiles/filedetails/?id=1114523346)
