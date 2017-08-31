@@ -12,3 +12,4 @@ Because it was needed, like everything else! One of the first things we started 
 - `Delete` prompts for deleting save
 - Buttons come with fancy colors!
 - Amount of wins always displayed
+- Double tapping a save will now load it
