@@ -9,5 +9,6 @@ Because it was needed, like everything else! One of the first things we started 
 - Ability to un-select a save file
 - `Enter` will open the save file selected
 - `Escape` prompts for closing game
+- `Delete` prompts for deleting save
 - Buttons come with fancy colors!
 - Amount of wins always displayed
