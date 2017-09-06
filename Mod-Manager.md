@@ -52,11 +52,14 @@ Your mod is supported but not on this list? Contact us ASAP!
 - [Dark Souls - Iron and Sun set](https://steamcommunity.com/sharedfiles/filedetails/?id=901653814)
 - [BERSERK Sword - Guts' Dragonslayer](https://steamcommunity.com/sharedfiles/filedetails/?id=898907919)
 
-### [BurdBurd](http://steamcommunity.com/id/Berrigio)
+### [BurdBurd](https://steamcommunity.com/id/Berrigio)
 - [BurdBurd's Critter Cache](https://steamcommunity.com/sharedfiles/filedetails/?id=1112579702)
 - [BurdBurd's Geo Recolour](https://steamcommunity.com/sharedfiles/filedetails/?id=1108726646)
 - [BurdBurd's Neo Recolour](https://steamcommunity.com/sharedfiles/filedetails/?id=1108199041)
 - [BurdBurd's Expanded Dungeons](https://steamcommunity.com/sharedfiles/filedetails/?id=1107603681)
 
-### [Caio](http://steamcommunity.com/id/Caioba2003)
-- [Delver em Português - Beta](http://steamcommunity.com/sharedfiles/filedetails/?id=1114523346)
+### [Caio](https://steamcommunity.com/id/Caioba2003)
+- [Delver em Português - Beta](https://steamcommunity.com/sharedfiles/filedetails/?id=1114523346)
+
+### [jimbo](https://steamcommunity.com/id/Osall)
+- [Classic Delver](https://steamcommunity.com/sharedfiles/filedetails/?id=899127335)
