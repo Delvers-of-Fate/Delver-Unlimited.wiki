@@ -60,6 +60,7 @@ Your mod is supported but not on this list? Contact us ASAP!
 
 ### [Caio](https://steamcommunity.com/id/Caioba2003)
 - [Delver em Português - Beta](https://steamcommunity.com/sharedfiles/filedetails/?id=1114523346)
+- [Delver magyar nyelven - Beta](https://steamcommunity.com/sharedfiles/filedetails/?id=1124964780)
 
 ### [jimbo](https://steamcommunity.com/id/Osall)
 - [Classic Delver](https://steamcommunity.com/sharedfiles/filedetails/?id=899127335)
