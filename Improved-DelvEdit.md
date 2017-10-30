@@ -1,4 +1,5 @@
 ## What's new
+- History tab
 - Native open / save file dialog
 - Exit button
 
