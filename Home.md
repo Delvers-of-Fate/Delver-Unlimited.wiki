@@ -7,13 +7,14 @@ Welcome to the Delver-Unlimited wiki!
 - [YouTube tutorial & showcase](https://youtu.be/Q8BZuU8ka9g)
 
 # Key features
+- History tab on DelvEdit
 - Mod manager
 - Improved file dialogs powered by JavaFX (for DelvEdit)
 - Set FPS limit
 - Extended command line argument support
 - Game icon
 - Borderless mode
-- MSAA (not working ATM)
+- MSAA (still not working!)
 - Option to disable Steamworks addon
 - Force custom resolution
 - Disabled v-sync
