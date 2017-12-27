@@ -5,7 +5,7 @@
 - [Improved DelvEdit](Improved-DelvEdit)
 - [Improved Start Menu Screen](Improved-Start-Menu-Screen)
 
-## General information
+## Links
 - [Official Thread on Steam](http://steamcommunity.com/app/249630/discussions/1/135513549095537831/)
 - [Preview Gallery](http://imgur.com/a/HsBWt)
 - [Releases Page](https://github.com/Council-Of-The-Delverers/Delver-Unlimited/releases)
