@@ -7,16 +7,12 @@ Welcome to the Delver-Unlimited wiki!
 
 # Key features
 - History tab on DelvEdit
-- Mod manager
 - Improved file dialogs powered by JavaFX (for DelvEdit)
-- Set FPS limit
 - Extended command line argument support
-- Game icon
 - Borderless mode
 - Option to disable Steamworks addon
 - Force custom resolution
-- Disabled v-sync
 - Skip intro videos, or skip the entire main menu
 - Confirm deleting save files
-- New shiny exit button in main menu
+- Revamped main menu
 - Revamped debug overlay
