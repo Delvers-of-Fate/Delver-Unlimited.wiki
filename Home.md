@@ -13,7 +13,6 @@ Welcome to the Delver-Unlimited wiki!
 - Extended command line argument support
 - Game icon
 - Borderless mode
-- MSAA (still not working!)
 - Option to disable Steamworks addon
 - Force custom resolution
 - Disabled v-sync
